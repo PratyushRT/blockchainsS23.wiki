@@ -11,7 +11,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 * Instructor Office Hours: TBD
 * TA Office Hours: TBD
 * CA Office Hours: TBD
-* Grading: Project (45%), Assignments (45%), Participation (10%)
+* Grading: Project TBD
 
 **Teaching Assistant:** Pratyush Ranjan Tiwari, Harry Eldridge
 * Email: pratyush, hme at cs.jhu.edu
@@ -19,11 +19,9 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Course Assistant:** TBD
 * Email: TBD
 
-**Discussion Board:** [Piazza] (piazza.com/jhu/spring2021/601641441)
+**Discussion Board:** TBD
 
 **Homeworks and project submissions**: via Gradescope (Entry Code: **TBD**)
-
-All course announcements will be made via Piazza, including class cancellations and assignment date changes. Please post questions and queries on Piazza, and expect a response within 48 hours.
 
 ## Texts
 
