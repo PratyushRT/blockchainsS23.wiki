@@ -1,14 +1,15 @@
 Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. 
 
-1/24/2021: Introduction 
+1/24/2023: Introduction 
 * Reading: NBFMG Chapter 0
 * [Lecture slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture0.pdf)
 
-1/26/2021: Crypto Background 
+1/26/2023: Crypto Background 
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * [Lecture slides]()
 
+TBD:
 1/31/2021: Crypto Background  - II
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
