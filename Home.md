@@ -6,7 +6,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Instructors:** Abhishek Jain & Matthew Green
 * Email: abhishek, mgreen at cs.jhu.edu
 
-**Time:** 12:00pm-1:15 pm Monday and Wednesday
+**Time:** 01:30-2:45 pm Tuesday and Thursday
 
 * Instructor Office Hours: TBD
 * TA Office Hours: TBD
