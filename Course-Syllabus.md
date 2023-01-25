@@ -3,6 +3,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 1/24/2023: Introduction 
 * Reading: NBFMG Chapter 0
 * [Lecture slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture0.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/02k-yDuRvgJ-pPaDA2eyJfuX0hpxTFZFKUju7GKQoX_fZzvYzIpKjsEIlHbppXdw.PlyfPRbfqKMAb71c)
 
 1/26/2023: Crypto Background 
 * Reading: NBFMG Chapter 1
