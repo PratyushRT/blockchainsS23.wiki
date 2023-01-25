@@ -9,7 +9,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Time:** 01:30-2:45 pm Tuesday and Thursday
 
 * Instructor Office Hours: TBD
-* TA Office Hours: TBD
+* TA Office Hours: 3-4 pm Tuesday and 1-2 pm Wednesday
 * CA Office Hours: TBD
 * Grading: Project TBD
 
@@ -19,7 +19,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Course Assistant:** TBD
 * Email: TBD
 
-**Discussion Board:** TBD
+**Discussion Board:** [Piazza](https://piazza.com/jhu/spring2023/601641441/info)
 
 **Homeworks and project submissions**: via Gradescope (Entry Code: **TBD**)
 
