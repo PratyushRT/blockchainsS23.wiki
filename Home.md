@@ -32,5 +32,8 @@ Some portions of the course will use [Bitcoin and Cryptocurrency Technologies](h
 ## Course Syllabus and Assignments
 
 * Course [[syllabus|Course-Syllabus]] page (includes reading and assignment due dates)
-* [[Assignments]] (will be updated when assignments are available)
 * A list of [[project ideas]] (will be updated soon)
+
+Assignments will appear here as they get released. Following are the tentative release dates:
+
+*[Assignment 1](https://github.com/PratyushRT/blockchainsS23/wiki/Assignment-1)- Releases Jan 31, due 14 Feb
