@@ -10,7 +10,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 
 * Instructor Office Hours: TBD
 * TA Office Hours: 
-    * Pratyush: 3-4 pm Tuesday 
+    * Pratyush: 3-4 pm Tuesday (Malone 338)
     * Harry: 1-2 pm Wednesday (Malone 338)
 * CA Office Hours: TBD
 * Grading: Project TBD
