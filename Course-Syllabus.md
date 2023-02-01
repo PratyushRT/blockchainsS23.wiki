@@ -16,6 +16,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
 * [Lecture slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture2.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/5rgAqMd_TgjxdEBgxfDHJXpUJNBT0JirXWLEJ8fYyqyUkII6oXtODR56a4jT_9O2.SE48Cd0B8hz__Jci?startTime=1675189798000)
 
 2/2/2021: Towards Bitcoin II
 * Reading: NBFMG Chapter 2
