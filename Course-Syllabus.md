@@ -2,23 +2,22 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 1/24/2023: Introduction 
 * Reading: NBFMG Chapter 0
-* [Lecture slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture0.pdf)
+* [Lecture slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture0.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/02k-yDuRvgJ-pPaDA2eyJfuX0hpxTFZFKUju7GKQoX_fZzvYzIpKjsEIlHbppXdw.PlyfPRbfqKMAb71c)
 
 1/26/2023: Crypto Background 
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
-* [Lecture slides](https://github.com/PratyushRT/blockchainsS21/blob/master/LectureSlides/Lecture1.pdf)
+* [Lecture slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture1.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/oizdXRvnwhScIQrjU28NieyuwpoN2tHxUhPOUhBF-cRQk7OhkicAZksnE86ULfrv.UDKNQTJfFW8JFKG1)
 
-TBD:
-1/31/2021: Crypto Background  - II
+1/31/2021: Towards Bitcoin
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
-* [Lecture Slides]()
+* [Lecture slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture2.pdf)
 
-2/2/2021: Towards Consensus & Bitcoin
+2/2/2021: Towards Bitcoin II
 * Reading: NBFMG Chapter 2
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
