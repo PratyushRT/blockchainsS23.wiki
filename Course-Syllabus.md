@@ -22,7 +22,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 2
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture4.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/play/yitvE8iGphrnwRsMRLZvFTbSefI1q-kbUEB9E3q4vzZwGM8OO7wUHcWE5IKCfPsKwRAwuJ4QqgA53UDJ.IL9uheSSNuAlnsUH?autoplay=true&startTime=1675362456000)
 
 2/7/2021: Proofs of Work & Bitcoin Consensus
 * Reading: NBFMG Chapter 2
