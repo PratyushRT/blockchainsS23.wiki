@@ -11,38 +11,36 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture1.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/oizdXRvnwhScIQrjU28NieyuwpoN2tHxUhPOUhBF-cRQk7OhkicAZksnE86ULfrv.UDKNQTJfFW8JFKG1)
 
-1/31/2021: Towards Bitcoin
+1/31/2023: Towards Bitcoin
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
 * [Lecture slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture2.pdf)
 * [Lecture recording](https://wse.zoom.us/rec/share/5rgAqMd_TgjxdEBgxfDHJXpUJNBT0JirXWLEJ8fYyqyUkII6oXtODR56a4jT_9O2.SE48Cd0B8hz__Jci?startTime=1675189798000)
 
-2/2/2021: Towards Bitcoin II
+2/2/2023: Towards Bitcoin II
 * Reading: NBFMG Chapter 2
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture4.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/play/yitvE8iGphrnwRsMRLZvFTbSefI1q-kbUEB9E3q4vzZwGM8OO7wUHcWE5IKCfPsKwRAwuJ4QqgA53UDJ.IL9uheSSNuAlnsUH?autoplay=true&startTime=1675362456000)
 
-2/7/2021: Proofs of Work & Bitcoin Consensus
+2/7/2023: Mechanics of Bitcoin I
 * Reading: NBFMG Chapter 2
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
-* Reading: [Pass-Seeman-shelat: Bitcoin Analysis](https://eprint.iacr.org/2016/454.pdf)
-* (Optional) Reading: [Dwork-Naor: Combating Junk Mail](https://web.cs.dal.ca/~abrodsky/7301/readings/DwNa93.pdf)
 * [Lecture Slides]()
 
-2/9/2021: Bitcoin Mechanics
+2/9/2023: Mechanics of Bitcoin II - Mining and Incentives
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 * [Lecture Slides]()
 
-2/14/2021: Bitcoin Mechanics - II
+2/14/2023: Smart Contracts and Ethereum I 
 * Reading: NBFMG Chapter 3,4,5
 * [Lecture Slides]()
 
-2/16/2021: Mining and Alternative Puzzles
+2/16/2023: Smart Contracts and Ethereum II
 * Reading: NBFMG Chapter 5,8
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
