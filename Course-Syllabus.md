@@ -108,7 +108,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture Slides-I]()
 * [Lecture Slides-II]()
 
-4/13/2021: On-chain oracles (TBD)
+4/13/2021: Bridges and Oracles (TBD)
 * Reading: [Chia](https://www.chiaexplorer.com/)
 * [Lecture Slides]()
 
