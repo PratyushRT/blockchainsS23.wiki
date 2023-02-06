@@ -94,12 +94,12 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 3/30/2021: Custody and Distributing Trust
 * [Lecture Slides]()
 
-4/4/2021: Alternative applications
+4/4/2021: Bridges and Oracles 
 * Reading: NBFGMG Chapter 9
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
 * [Lecture Slides]()
 
-4/6/2021: TBD (invited lecture)
+4/6/2021: Alternative applications (Filecoin, Helium, etc.)
 * [Lecture Slides]()
 
 4/11/2021: Midterm (in class)
@@ -108,8 +108,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture Slides-I]()
 * [Lecture Slides-II]()
 
-4/13/2021: Bridges and Oracles (TBD)
-* Reading: [Chia](https://www.chiaexplorer.com/)
+4/13/2021: TBD
 * [Lecture Slides]()
 
 4/18/2021: Group Presentations - I
