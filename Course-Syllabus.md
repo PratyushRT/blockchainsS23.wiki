@@ -31,7 +31,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * [Lecture Slides]()
 
-2/9/2023: Mechanics of Bitcoin II, Mining and Incentives I
+2/9/2023: Mechanics of Bitcoin II / Mining and Incentives I
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 * [Lecture Slides]()
@@ -50,7 +50,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Cuckoo Cycles](https://eprint.iacr.org/2014/059.pdf)
 * [Lecture Slides]()
 
-2/23/2021: Ethereum and Smart Contracts III
+2/23/2021: Decentralized Finance
 * Reading: NBFMG Chapter 6
 * Reading: [CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
@@ -66,54 +66,49 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 * [Lecture Slides]()
 
-3/7/2021: Proof of Stake - I
+3/7/2021: MEV and Related Challenges 
 * Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
 * [Lecture Slides]()
 
-3/9/2021: Proof of Stake - II
+3/9/2021: Scaling I
 * [Lecture Slides]()
 
-3/14/2021: Scaling - I
+3/14/2021: Scaling II
 * Reading: [Lightning Network](https://lightning.network/lightning-network-paper.pdf)
 * Reading: [Wormhole Attack](https://par.nsf.gov/servlets/purl/10168773)
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
 * [Lecture Slides]()
 
-3/16/2021: Scaling - II
-* Reading: [Thunderella](https://eprint.iacr.org/2017/913.pdf)
+3/16/2021: Anonymity I
 * [Lecture Slides]()
 
 3/21/2021: Spring Break
 
 3/23/2021: Spring Break
 
-3/28/2021: Smart Contracts and Ethereum
-* Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
+3/28/2021: Anonymity II
 * [Lecture Slides]()
 
-3/30/2021: Applications of Blockchains - I
-* Reading: NBFGMG Chapter 9
+3/30/2021: Custody and Distributing Trust
 * [Lecture Slides]()
 
-4/4/2021: Applications of Blockchains - II
+4/4/2021: Alternative applications
 * Reading: NBFGMG Chapter 9
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
 * [Lecture Slides]()
 
-4/6/2021: Applications of Blockchains - III
-* Reading: [One-Time Programs](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/01/2008-One_Time.pdf)
-* Reading: [One-Time Programs from Blockchains](https://eprint.iacr.org/2017/935.pdf)
+4/6/2021: TBD (invited lecture)
 * [Lecture Slides]()
 
-4/11/2021: Applications of Blockchains - IV & (Distributed) Oracles for Smart Contracts
+4/11/2021: Midterm (in class)
 * Reading: [Fair MPC](https://eprint.iacr.org/2017/1091.pdf)
 * Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
 * [Lecture Slides-I]()
 * [Lecture Slides-II]()
 
-4/13/2021: Guest Lecture: Proofs of Space-Time & Chia ([Krzysztof Pietrzak](https://ist.ac.at/en/research/pietrzak-group/))
+4/13/2021: On-chain oracles (TBD)
 * Reading: [Chia](https://www.chiaexplorer.com/)
 * [Lecture Slides]()
 
