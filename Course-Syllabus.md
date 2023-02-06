@@ -31,40 +31,39 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * [Lecture Slides]()
 
-2/9/2023: Mechanics of Bitcoin II - Mining and Incentives
+2/9/2023: Mechanics of Bitcoin II, Mining and Incentives I
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 * [Lecture Slides]()
 
-2/14/2023: Smart Contracts and Ethereum I 
-* Reading: NBFMG Chapter 3,4,5
-* [Lecture Slides]()
-
-2/16/2023: Smart Contracts and Ethereum II
-* Reading: NBFMG Chapter 5,8
+2/14/2023: Mining and Incentives II
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 * [Lecture Slides]()
 
-2/21/2021: Alternative Puzzles - II
+2/16/2023: Ethereum and Smart Contracts I
+* Reading: NBFMG Chapter 5,8
+* [Lecture Slides]()
+
+2/21/2021: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
 * Reading: [Cuckoo Cycles](https://eprint.iacr.org/2014/059.pdf)
 * [Lecture Slides]()
 
-2/23/2021: Anonymity
+2/23/2021: Ethereum and Smart Contracts III
 * Reading: NBFMG Chapter 6
 * Reading: [CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * [Lecture Slides]()
 
-2/28/2021: Anonymity - II
+2/28/2021: Anonymity - I
 * Reading: NBFMG Chapter 6
 * Reading: [RingCT](https://eprint.iacr.org/2015/1098.pdf)
 * Reading: [Mike Rosulek: ZK Proofs for Sudoku](http://web.engr.oregonstate.edu/~rosulekm/pubs/zk-waldo-talk.pdf)
 * [Lecture Slides]()
 
-3/2/2021: Anonymity - III
+3/2/2021: Anonymity - II
 * Reading: NBFMG Chapter 6
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 * [Lecture Slides]()
