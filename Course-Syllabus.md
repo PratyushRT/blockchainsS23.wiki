@@ -29,14 +29,15 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 2
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture5.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/lgolsyUedmg2AuqDI3Se4qARGWzSilbI9xm0rbyu59HaGKG5inUCguxa2VMRfwIk.ig1FMfVSplt56tGa)
 
-2/9/2023: Mechanics of Bitcoin II / Mining and Incentives I
+2/9/2023: Mechanics of Bitcoin II 
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 * [Lecture Slides]()
 
-2/14/2023: Mining and Incentives II
+2/14/2023: Mining and Incentives
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 * [Lecture Slides]()
