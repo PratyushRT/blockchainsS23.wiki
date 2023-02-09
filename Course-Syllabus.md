@@ -37,7 +37,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture6.pdf)
-* [Lecture Recording]()
+* [Lecture Recording](https://wse.zoom.us/rec/share/sUMzKr1ub4blE3r_eIO71Jh_WpsEqp2W7pamfjGH1cr1KhVPY5wO268VS8a9t0CW.X7eKL3BuVk7NscQs)
 
 2/14/2023: Mining and Incentives
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
