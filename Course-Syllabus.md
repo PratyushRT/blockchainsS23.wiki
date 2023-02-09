@@ -29,6 +29,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 2
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
+* (Optional) Reading: [Analysis of Bitcoin](https://eprint.iacr.org/2016/454)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture5.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/lgolsyUedmg2AuqDI3Se4qARGWzSilbI9xm0rbyu59HaGKG5inUCguxa2VMRfwIk.ig1FMfVSplt56tGa)
 
