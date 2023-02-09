@@ -36,7 +36,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 2/9/2023: Mechanics of Bitcoin II 
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture6.pdf)
+* [Lecture Recording]()
 
 2/14/2023: Mining and Incentives
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
