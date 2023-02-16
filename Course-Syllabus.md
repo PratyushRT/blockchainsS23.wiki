@@ -46,7 +46,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 2/16/2023: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Lecture7.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/1YiZCz7eq8uWTyP1RtRAk76QWipzqZG_6zyVYHdSBe6fFEgLzG5R-pEtEi-cYmKu.-9KdJx1BL6FMXbCk?startTime=1676571841000)
 
 2/21/2021: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
