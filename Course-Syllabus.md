@@ -61,16 +61,16 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * [Lecture Slides]()
 
-2/28/2021: Proof of Stake I
+2/28/2021: TBA
 * Reading: [RingCT](https://eprint.iacr.org/2015/1098.pdf)
 * Reading: [Mike Rosulek: ZK Proofs for Sudoku](http://web.engr.oregonstate.edu/~rosulekm/pubs/zk-waldo-talk.pdf)
 * [Lecture Slides]()
 
-3/2/2021: Proof of Stake II
+3/2/2021: Proof of Stake I
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 * [Lecture Slides]()
 
-3/7/2021: MEV and Related Challenges 
+3/7/2021: Proof of Stake II 
 * Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
