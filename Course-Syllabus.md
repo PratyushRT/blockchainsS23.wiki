@@ -54,16 +54,12 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Lecture8.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/yoFKN2Z8mUR7BYFuvHYzRiHzA3-VWg43vHyJtve6tIeBfjrnTQV8NJwmAQMD0GM.MgDIum_I1qdO7oBh?startTime=1677003883000)
 
-2/23/2021: Decentralized Finance
-* Reading: NBFMG Chapter 6
-* Reading: [CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
+2/23/2021: Ethereum and Smart Contracts III (Solidity etc.)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * [Lecture Slides]()
 
-2/28/2021: TBA
-* Reading: [RingCT](https://eprint.iacr.org/2015/1098.pdf)
-* Reading: [Mike Rosulek: ZK Proofs for Sudoku](http://web.engr.oregonstate.edu/~rosulekm/pubs/zk-waldo-talk.pdf)
+2/28/2021: DeFi 
 * [Lecture Slides]()
 
 3/2/2021: Proof of Stake I
