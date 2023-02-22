@@ -57,6 +57,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 2/23/2021: Ethereum and Smart Contracts III (Solidity etc.)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
+* Reading: [Merkle Patricia Trie](https://ethereum.org/en/developers/docs/data-structures-and-encoding/patricia-merkle-trie/)
 * [Lecture Slides]()
 
 2/28/2021: DeFi 
