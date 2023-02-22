@@ -51,8 +51,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 2/21/2021: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
-* Reading: [Cuckoo Cycles](https://eprint.iacr.org/2014/059.pdf)
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Lecture8.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/yoFKN2Z8mUR7BYFuvHYzRiHzA3-VWg43vHyJtve6tIeBfjrnTQV8NJwmAQMD0GM.MgDIum_I1qdO7oBh?startTime=1677003883000)
 
 2/23/2021: Decentralized Finance
 * Reading: NBFMG Chapter 6
