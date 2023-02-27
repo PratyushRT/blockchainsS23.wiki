@@ -63,6 +63,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 2/28/2021: DeFi 
 * [Lecture Slides]()
+* [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
 
 3/2/2021: Proof of Stake I
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
