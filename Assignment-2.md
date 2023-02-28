@@ -103,7 +103,7 @@ Remix should work out-of-the-box in a modern browser. However, running your code
 
 To run a test, you’ll need to compile the contract that contains the test you want to run (e.g. VickreyAuctionTestBasic.sol). 
 You can do so by right-clicking the file in the file browser and selecting "compile."
-Then, click the Ethereum symbol in left nav bar to go to the "deploy and run transactions" browser.
+Then, click the Ethereum symbol in the left nav bar to go to the "deploy and run transactions" browser.
 You will also need to make sure to give the contract an initial balance of at least 0.001 ether. For VickreyAuctionTestAdvanced.sol, you will need to manually raise the gas limit for this to work. The parameters in the following image should work for each test contract.
 
 ![Deploy Parameters](remix-deploy.png)
