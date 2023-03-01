@@ -19,6 +19,15 @@ Change the line from `import gist/Timer.sol;` to `import "gist-6c144b00ae9e26fbb
 
 ![Remix Filesystem Screenshot](remix-fe.png)
 
+### Local Development
+
+Unfortunately, Hopkins blocks Ethereum-related websites while on their network, preventing access to the online Remix IDE.
+If you would like to work on this assignment while on the Hopkins campus, you should download the local version of the IDE: https://remix-project.org/.
+
+Then, you can download the starter code directly from the gist: https://gist.github.com/heldridge/6c144b00ae9e26fbbb93dc0fd5acfa89
+
+With the downloaded code, you should set up your development environment as shown in the screenshot above, and continue to develop locally. 
+
 ## Part 1: Dutch auction
 **TLDR: Price descends until some bidder is willing to pay it**
 
