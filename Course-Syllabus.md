@@ -66,17 +66,17 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture Recording](https://wse.zoom.us/rec/share/SVJrnqieJvEjGWbQ1nXsj_rd4qWMDqcNFNC-NxgsGtu_PkqWM6FoWIESImH1FSXD.ujw1CUfFPbqdqq2o?startTime=1677608808000)
 * [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
 
-3/2/2021: Proof of Stake I
+3/2/2021: DeFi
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 * [Lecture Slides]()
 
-3/7/2021: Proof of Stake II 
+3/7/2021: Anonymity I
 * Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
 * [Lecture Slides]()
 
-3/9/2021: Scaling I
+3/9/2021: Anonymity II
 * [Lecture Slides]()
 
 3/14/2021: Scaling II
