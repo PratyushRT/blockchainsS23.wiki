@@ -62,7 +62,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture Recording](https://wse.zoom.us/rec/share/c5ysQ054zMkhAVL8-Jnc4gnHhuotDpJWQWe7FkXoxIgYEe4Mws1XW613mktdQbof.mdCARknfbSbgsU6m?startTime=1677176648000)
 
 2/28/2021: DeFi 
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Lecture10.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/SVJrnqieJvEjGWbQ1nXsj_rd4qWMDqcNFNC-NxgsGtu_PkqWM6FoWIESImH1FSXD.ujw1CUfFPbqdqq2o?startTime=1677608808000)
 * [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
 
 3/2/2021: Proof of Stake I
