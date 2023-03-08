@@ -61,14 +61,15 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Lecture9.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/c5ysQ054zMkhAVL8-Jnc4gnHhuotDpJWQWe7FkXoxIgYEe4Mws1XW613mktdQbof.mdCARknfbSbgsU6m?startTime=1677176648000)
 
-2/28/2021: DeFi 
+2/28/2021: Smart Contracts contd. & DeFi 
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Lecture10.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/SVJrnqieJvEjGWbQ1nXsj_rd4qWMDqcNFNC-NxgsGtu_PkqWM6FoWIESImH1FSXD.ujw1CUfFPbqdqq2o?startTime=1677608808000)
 * [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
 
-3/2/2021: DeFi
+3/2/2021: DeFi applications
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Lecture11.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/QTjXvdXE0XoZtAAnsw10OXjdWZIYeWVR34S9qhWn_ow-BPOQDzXqusVxoFKc0mui.Nnae5vPAVNT-aO9_?startTime=1677781499000)
 
 3/7/2021: Anonymity I
 * Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
