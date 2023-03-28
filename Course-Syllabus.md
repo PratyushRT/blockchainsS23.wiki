@@ -93,8 +93,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 3/23/2021: Spring Break
 
-3/28/2021: Anonymity II
-* [Lecture Slides]()
+3/28/2021: Alternative Consensus
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/BFT.pdf)
 
 3/30/2021: Custody and Distributing Trust
 * [Lecture Slides]()
