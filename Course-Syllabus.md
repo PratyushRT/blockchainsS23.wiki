@@ -93,15 +93,15 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 3/23/2021: Spring Break
 
-3/28/2021: Alternative Consensus
+3/28/2021: Alternative Consensus I 
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/BFT.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/7BgTZAavr-mu6r6lMyNWF4Pai-mbum6ndLoaJVRW7lOhZhZemlYa2z7aDzBaNIiP.C565gzSPDU3E8Y9E?startTime=1680024312000)
 
-3/30/2021: Custody and Distributing Trust
-* [Lecture Slides]()
+3/30/2021: Alternative Consensus II
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/BFT2.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/kjdgNCaq_k-VBssqUkBiT-XYFbBfq4gTRBwelosG54WASaoOlrolnBVNqZoEfvMt.2_Pp-hA-ng1pwn1Y?startTime=1680197533000)
 
-4/4/2021: Bridges and Oracles 
-* Reading: NBFGMG Chapter 9
-* Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
+4/4/2021: Alternative Consensus III
 * [Lecture Slides]()
 
 4/6/2021: Alternative applications (Filecoin, Helium, etc.)
