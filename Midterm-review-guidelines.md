@@ -1,14 +1,15 @@
 The midterm will cover all topics covered in class prior to the midterm. These include:
 
 * Bitcoin and Nakamoto consensus
-* * Design of Bitcoin style consensus, design of the Bitcoin network, sybil-resistance, etc.
+* * Design of Bitcoin style consensus, design of the Bitcoin network, sybil-resistance, etc. (I.e., read the Nakamoto paper!)
+* * The P2P network (see reading)
 * * How do things like the heaviest chain rule work, and what happens in the event of an accidental fork
 * * Basic cryptography notions, hashing and proof-of-work
-* * Attacks on Bitcoin consensus (e.g., 51%, selfish mining attacks.)
+* * Attacks on Bitcoin consensus (e.g., 51%, selfish mining attacks), and optimizations: ASIC-Boost
 
 * Bitcoin transaction mechanics
 * * Digital signing and Bitcoin addresses
-* * The UTXO set, transaction scripts and how transactions are processed
+* * The UTXO set, transaction scripts and how transactions are processed, the Merkle tree
 * * Other Bitcoin details, like how scripts can implement (unidirectional) payment channels
 * * Alternative PoW schemes (Litecoin, etc.)
 
@@ -38,5 +39,10 @@ The midterm will cover all topics covered in class prior to the midterm. These i
 * * What is proof-of-stake, proof-of-authority and proof-of-work, and what are the tradeoffs and limitations
 * * Overview (not details) of schemes like Ethereum PoS, Avalanche, Algorand's VRF sortition scheme.
 
+* Bridges and oracles, scaling
+* * What are the various scaling techiques for Bitcoin and Ethereum
+* * * Payment channels (lightning network), Layer 2 rollups (optimistic and ZK) at a high level: how does each work?
+* * What are cross-chain bridges and how can they work? How do rollups communicate with a base (Layer 1) chain?
+* * What are on-chain oracles (read Chainlink paper) and how can they work, what applications do they support?
 
 
