@@ -36,8 +36,7 @@ The midterm will cover all topics covered in class prior to the midterm. These i
 * * What is consensus (definitionally) and what are the known limits of classical BFT consensus
 * * * At a high level, how do protocols like Tendermint work
 * * What is proof-of-stake, proof-of-authority and proof-of-work, and what are the tradeoffs and limitations
-* * Overview (not details) of schemes like Ethereum PoS, Avalanche, Algorand's VRF sortition scheme
-
+* * Overview (not details) of schemes like Ethereum PoS, Avalanche, Algorand's VRF sortition scheme.
 
 
 
