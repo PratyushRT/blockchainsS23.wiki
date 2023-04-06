@@ -43,6 +43,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Mining.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/DVeGR4DQyYwZvVrO0vsU3kZTRiuUNLNGm6Vnfbj1nUSWqRjJA71OlNg8vqEzHRJ6.bqXj6IiBHa664lCv)
 
 2/16/2023: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
