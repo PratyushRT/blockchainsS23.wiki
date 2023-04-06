@@ -106,17 +106,16 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * See previous lecture slides
 * [Lecture recording](https://wse.zoom.us/rec/share/vb6-9qEtFQFvG8JKAYKy3TcyOlOa47dhq8h8Y5Mt--X3gdnrJk10MkBWfQQLU6yn.qAFmfzyvWIUfe5v6?startTime=1680629192000)
 
-4/6/2021: Alternative applications (Filecoin, Helium, etc.)
+4/6/2021: Key Management and Threshold Cryptography
 * [Lecture Slides]()
+* [Lecture Recording]()
 
 4/11/2021: Midterm (in class)
-* Reading: [Fair MPC](https://eprint.iacr.org/2017/1091.pdf)
-* Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
-* [Lecture Slides-I]()
-* [Lecture Slides-II]()
 
 4/13/2021: TBD
+* Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
 * [Lecture Slides]()
+* [Lecture Recording]()
 
 4/18/2021: Group Presentations - I
 
