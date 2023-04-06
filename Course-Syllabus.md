@@ -22,7 +22,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 2
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
-* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture3.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture4.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/play/yitvE8iGphrnwRsMRLZvFTbSefI1q-kbUEB9E3q4vzZwGM8OO7wUHcWE5IKCfPsKwRAwuJ4QqgA53UDJ.IL9uheSSNuAlnsUH?autoplay=true&startTime=1675362456000)
 
 2/7/2023: Mechanics of Bitcoin I
@@ -30,19 +30,19 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * (Optional) Reading: [Analysis of Bitcoin](https://eprint.iacr.org/2016/454)
-* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture4.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture5.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/lgolsyUedmg2AuqDI3Se4qARGWzSilbI9xm0rbyu59HaGKG5inUCguxa2VMRfwIk.ig1FMfVSplt56tGa)
 
 2/9/2023: Mechanics of Bitcoin II 
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
-* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture5.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture6.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/sUMzKr1ub4blE3r_eIO71Jh_WpsEqp2W7pamfjGH1cr1KhVPY5wO268VS8a9t0CW.X7eKL3BuVk7NscQs)
 
 2/14/2023: Mining and Incentives
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
-* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Lecture6.pdf)
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/master/LectureSlides/Mining.pdf)
 
 2/16/2023: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
