@@ -108,7 +108,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 4/6/2021: Key Management and Threshold Cryptography
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/KeyManagement.pdf)
-* [Lecture Recording]()
+* [Lecture Recording](https://wse.zoom.us/rec/share/AwZCMUZDlPOzNtUdbarTEvj6syj5RLAmY0iQIwezLdygyOiSMfb1rb8ciF_PA55b.mF2dvzXj2H7D7wXs)
 
 4/11/2021: Midterm (in class)
 
