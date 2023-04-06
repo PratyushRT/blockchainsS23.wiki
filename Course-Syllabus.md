@@ -73,28 +73,28 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture Recording](https://wse.zoom.us/rec/share/QTjXvdXE0XoZtAAnsw10OXjdWZIYeWVR34S9qhWn_ow-BPOQDzXqusVxoFKc0mui.Nnae5vPAVNT-aO9_?startTime=1677781499000)
 
 3/7/2021: Anonymity I
-* Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
-* Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
-* (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Anonymity-1.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/7Uufslqe7P-lFBesefWhhRoLa_B5BhesB_CzsiJpmkbKhdiNgqIGvJMzia7yFCZf.yVnFZS-As5WoYlls)
 
-3/9/2021: Anonymity II
-* [Lecture Slides]()
+3/9/2021: No Class
 
-3/14/2021: Scaling II
-* Reading: [Lightning Network](https://lightning.network/lightning-network-paper.pdf)
-* Reading: [Wormhole Attack](https://par.nsf.gov/servlets/purl/10168773)
+3/14/2021: Anonymity II
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
-* [Lecture Slides]()
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Anonymity-2.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/Fup580rRcPDWTB09nYopwdPiz3uPDxcnThe0btumIKO5bLmOBNVQUrryJKUHUIZH.cxYHiqxJdy0F81Ct)
 
-3/16/2021: Anonymity I
-* [Lecture Slides]()
+3/16/2021: Anonymity III
+* [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/Anonymity-3.pdf)
+* [Lecture Recording](https://wse.zoom.us/rec/share/adsMB3bq6skkUHr-nbOy-78g4c2yRlOcTHt-9kxwRuRRemH2LFX8gh7xgfYfPfOB.BmfVBXCaTpjZpEU9)
 
 3/21/2021: Spring Break
 
 3/23/2021: Spring Break
 
 3/28/2021: Alternative Consensus I 
+* Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
+* Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+* (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
 * [Lecture Slides](https://github.com/PratyushRT/blockchainsS23/blob/main/LectureSlides/BFT.pdf)
 * [Lecture Recording](https://wse.zoom.us/rec/share/7BgTZAavr-mu6r6lMyNWF4Pai-mbum6ndLoaJVRW7lOhZhZemlYa2z7aDzBaNIiP.C565gzSPDU3E8Y9E?startTime=1680024312000)
 
