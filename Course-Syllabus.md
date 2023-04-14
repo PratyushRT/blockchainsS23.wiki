@@ -112,15 +112,16 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 4/11/2021: Midterm (in class)
 
-4/13/2021: TBD
+4/13/2021: Threshold Cryptography (II) and Oracle Networks
 * Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
+* [Lecture Recording]()
+
+4/18/2021: Rollups
 * [Lecture Slides]()
 * [Lecture Recording]()
 
-4/18/2021: Group Presentations - I
+4/20/2021: Group Presentations - I
 
-4/20/2021: Group Presentations - II
+4/25/2021: Group Presentations - II
 
-4/25/2021: Group Presentations - III
-
-4/27/2021: Last Class
+4/27/2021: Group Presentations - III
